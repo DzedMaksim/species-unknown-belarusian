@@ -2,7 +2,9 @@
 
 Неафіцыйны пераклад **клясычным правапісам** для Steam / Windows.
 
-[**Спампаваць пераклад 0.1.3**](https://github.com/DzedMaksim/species-unknown-belarusian/releases/latest/download/Species_Unknown_BE_0.1.3.zip) · [Усе рэлізы](https://github.com/DzedMaksim/species-unknown-belarusian/releases)
+[Кіраўніцтва ў Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3850861074)
+
+[**Спампаваць пераклад 0.1.3**](https://github.com/DzedMaksim/species-unknown-belarusian/releases/download/v0.1.3/Species_Unknown_BE_0.1.3.zip) · [Усе рэлізы](https://github.com/DzedMaksim/species-unknown-belarusian/releases)
 
 Правераная вэрсія гульні: **0.27.5**. Перакладзеныя **1277 радкоў** асноўнага моўнага файла: інтэрфэйс, налады, кантракты, кодэкс і падказкі. Дададзеныя беларускія літары ў запасны шрыфт і выпраўленае дрыжаньне мэню тыпаў кантрактаў.
 
